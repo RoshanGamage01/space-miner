@@ -2,3 +2,5 @@
 *.tmp
 build/
 shots/
+config.bat
+node_modules
