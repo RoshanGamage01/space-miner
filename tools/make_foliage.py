@@ -1,4 +1,8 @@
 """Build leaf-cluster cards (RGBA) for the tree generator from scanned leaf atlases."""
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import math, random, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
